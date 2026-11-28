@@ -804,10 +804,11 @@ still prints at 38 dpi, so going bigger later is possible without a reshoot.
       **instagram.com in Safari on the phone → Ad tools → Payment settings** (the app says "Ad account
       restricted" until then)
 - [x] First boost results ✅ (checked 2026-11-28): $34.88 spent, 4,220 people reached, 5,720 views, 203 post engagements, **190 link clicks = about 18¢ each** (guide says under $1 is good). **No sales** from it (Janet, 2026-11-28)
-- [ ] **Second boost: earrings carousel** (planned 2026-11-28). Eight close-up photos in
+- [x] **Second boost: earrings carousel** ✅ boosted 2026-11-28. Eight close-up photos in
       `werecured-product-photos/boost-2026-11-earrings/`, caption and steps in `marketing/BOOSTING_POSTS.md`
       ("Boost 2"). Link werecured.ca/#earrings, Victoria makers audience, $35 over 7 days. Tests whether a
       $25–40 price point turns cheap clicks into sales
+- [ ] Check the earrings boost results around 2026-12-05 (clicks, cost per click, any sales), then plan one last short boost to end by Dec 10
 - **Where to link:** a reel showing several pieces → **werecured.ca** (tag those pieces Featured so they
   lead the home page); a post about one piece → `werecured.ca/#product/<handle>` opens just that piece
 - [x] Invite friends to follow the Facebook Page ✅ (found already done, 2026-11-25: the invite list shows everyone as invited; Facebook offers this when a Page is first set up)
