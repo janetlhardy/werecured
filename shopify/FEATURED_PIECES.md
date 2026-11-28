@@ -27,11 +27,24 @@ tag, then Save.
   sideways through them. If you tag more than 8, the most recently added ones show.
 - **Fewer is fine too.** Four looks lovely as a single row.
 - **Sold pieces drop out by themselves**, so the row never shows something people can't buy.
-- **If nothing is tagged**, the row doesn't disappear. It turns into **New Arrivals** and shows your
-  8 newest pieces instead.
+- **If nothing is tagged**, the Featured row simply doesn't show. The New Arrivals row (below) is
+  always there, so the home page never looks empty.
 - The tag doesn't care about capitals: Featured, featured or FEATURED all work.
 - **The NEW badge is separate.** Any piece that went live in the last 30 days gets a little "NEW"
   label on its photo, wherever it shows. You don't tag anything for that; it takes care of itself.
+
+## New Arrivals (automatic)
+
+Right under Featured there's a second row, **New Arrivals**. It fills itself: the **8 newest pieces**
+you've made active in Shopify, newest first. You don't tag anything. When you add a new piece, it
+shows up there straight away and the oldest one drops off the end.
+
+- Sold pieces drop out by themselves, the same as Featured.
+- A piece that's already in Featured isn't repeated in New Arrivals; the next-newest piece takes its
+  place instead.
+- "Newest" means when the piece went **live** in Shopify, not when you made it.
+
+(Added 2026-11-28. Before that, New Arrivals only appeared when nothing was tagged Featured.)
 
 ## How often to change it
 
