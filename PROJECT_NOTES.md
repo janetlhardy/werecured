@@ -803,7 +803,7 @@ still prints at 38 dpi, so going bigger later is possible without a reshoot.
       no reel could be boosted (library music), and the prepaid ad account needed funds added via
       **instagram.com in Safari on the phone → Ad tools → Payment settings** (the app says "Ad account
       restricted" until then)
-- [ ] Check the boost's results around 2026-11-23 (link clicks, cost per click, Shopify orders)
+- [x] First boost results ✅ (checked 2026-11-28): $34.88 spent, 4,220 people reached, 5,720 views, 203 post engagements, **190 link clicks = about 18¢ each** (guide says under $1 is good). Sapphire Cascade itself has not sold; whether any other order came in is still to check in Shopify
 - **Where to link:** a reel showing several pieces → **werecured.ca** (tag those pieces Featured so they
   lead the home page); a post about one piece → `werecured.ca/#product/<handle>` opens just that piece
 - [x] Invite friends to follow the Facebook Page ✅ (found already done, 2026-11-25: the invite list shows everyone as invited; Facebook offers this when a Page is first set up)

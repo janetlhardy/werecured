@@ -122,4 +122,4 @@ Keep a note here so you can see what each boost did.
 
 | Dates | Post | Area | Spent | Clicks | Sales |
 |---|---|---|---|---|---|
-| Nov 20–27, 2026 | Sapphire Cascade photo | Victoria | $35 | | |
+| Nov 20–27, 2026 | Sapphire Cascade photo | Victoria | $34.88 | 190 (18¢ each); 4,220 reached | bowl not sold; other orders? |
