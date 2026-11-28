@@ -89,25 +89,29 @@
     .shop-sec { display: none; }
     .shop-sec.active { display: block; }
     body.shop-view #featured,
+    body.shop-view #new-arrivals,
     body.shop-view #hero,
     body.shop-view #about,
     body.shop-view #contact { display: none; }
 
-    /* Featured row: hidden until the products load and there's something to show */
-    #featured { display: none; padding-bottom: 20px; }
-    #featured.has-items { display: block; }
-    body.shop-view #featured.has-items { display: none; }
+    /* Home-page rows (Featured, New Arrivals): hidden until the products load and there's something to show */
+    .home-row { display: none; padding-bottom: 20px; }
+    .home-row.has-items { display: block; }
+    body.shop-view .home-row.has-items { display: none; }
     #featured .section-label   { color: var(--lime); }
     #featured .section-title   { color: var(--yellow); }
     #featured .section-divider { background: linear-gradient(90deg, var(--yellow), var(--lime)); }
+    #new-arrivals .section-label   { color: var(--orange); }
+    #new-arrivals .section-title   { color: var(--hot-pink); }
+    #new-arrivals .section-divider { background: linear-gradient(90deg, var(--hot-pink), var(--orange)); }
     @media (max-width: 600px) {
-      /* on a phone the featured pieces sit in one row you swipe sideways */
-      #featured .gallery {
+      /* on a phone each home-page row is one strip you swipe sideways */
+      .home-row .gallery {
         display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
         gap: 16px; padding: 4px 4px 14px; margin: 0 -20px; padding-left: 20px; padding-right: 20px;
       }
-      #featured .card { flex: 0 0 72%; scroll-snap-align: center; height: auto; }
-      #featured .card:hover { transform: none; }
+      .home-row .card { flex: 0 0 72%; scroll-snap-align: center; height: auto; }
+      .home-row .card:hover { transform: none; }
     }
 
     #shop .section-label   { color: var(--yellow); }
@@ -803,11 +807,21 @@
     </div>
   </section>
 
-  <!-- Featured: pieces tagged "Featured" in Shopify (or the newest, if none are tagged). Filled by renderFeatured() -->
-  <section id="featured">
+  <!-- Featured: pieces tagged "Featured" in Shopify (row hidden if none are tagged). Filled by renderFeatured() -->
+  <section id="featured" class="home-row">
     <div class="section-header">
       <p class="section-label">Handpicked</p>
       <h2 class="section-title">Featured</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="gallery"></div>
+  </section>
+
+  <!-- New Arrivals: the 8 most recently published pieces for sale, automatic. Filled by renderFeatured() -->
+  <section id="new-arrivals" class="home-row">
+    <div class="section-header">
+      <p class="section-label">Just Added</p>
+      <h2 class="section-title">New Arrivals</h2>
       <div class="section-divider"></div>
     </div>
     <div class="gallery"></div>
@@ -1067,7 +1081,7 @@
       // the tiles sit under the hero on the home view, and under the gallery in a category view
       const shop = document.getElementById('shop');
       if (cat) document.getElementById('about').before(shop);
-      else document.getElementById('featured').after(shop);
+      else document.getElementById('new-arrivals').after(shop);
       const navHref = cat ? '#' + cat : (id === 'contact' ? '#contact' : '#hero');
       document.querySelectorAll('nav a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === navHref));
       const target = !cat && id !== 'hero' && document.getElementById(id);
@@ -1146,7 +1160,7 @@
     }
 
     // 2. Render products into their section galleries (products live in Shopify, not the HTML)
-    // One product card. The same piece can appear twice (its category and the Featured row),
+    // One product card. The same piece can appear up to three times (its category, Featured, New Arrivals),
     // so every Add to Cart button for a piece is remembered and updated together.
     // A piece counts as new for this many days after it goes live in Shopify
     const NEW_DAYS = 30;
@@ -1222,23 +1236,25 @@
       console.log('Shop: rendered ' + rendered + ' products from Shopify');
     }
 
-    // Featured row on the home view: pieces Janet tags "Featured" in Shopify (up to 8, sold ones
-    // left out). With nothing tagged, it shows the newest pieces as "New Arrivals" instead.
-    const FEATURED_MAX = 8;
-    function renderFeatured(products){
-      const sec = document.getElementById('featured');
+    // Two rows on the home view, sold pieces left out of both:
+    //  - Featured: pieces Janet tags "Featured" in Shopify (up to 8). Hidden when nothing is tagged.
+    //  - New Arrivals: the 8 most recently published pieces not already in Featured, automatic (since 2026-11-28; before that
+    //    it only appeared in place of Featured when nothing was tagged).
+    const ROW_MAX = 8;
+    function fillRow(id, picks){
+      const sec = document.getElementById(id);
       const gallery = sec.querySelector('.gallery');
-      const newest = (a,b) => (b.created || '').localeCompare(a.created || '');
-      const forSale = products.filter(p => p.avail && TYPE_TO_SECTION[p.type]);
-      let picks = forSale.filter(p => p.tags.some(t => t.trim().toLowerCase() === 'featured'));
-      const handpicked = picks.length > 0;
-      if(!handpicked) picks = forSale.slice();
-      picks = picks.sort(newest).slice(0, FEATURED_MAX);
-      sec.querySelector('.section-label').textContent = handpicked ? 'Handpicked' : 'Just Added';
-      sec.querySelector('.section-title').textContent = handpicked ? 'Featured' : 'New Arrivals';
       gallery.innerHTML = '';
       picks.forEach(p => gallery.appendChild(makeCard(p)));
       sec.classList.toggle('has-items', picks.length > 0);
+    }
+    function renderFeatured(products){
+      const newest = (a,b) => (b.published || '').localeCompare(a.published || '');
+      const forSale = products.filter(p => p.avail && TYPE_TO_SECTION[p.type]).sort(newest);
+      const featured = forSale.filter(p => p.tags.some(t => t.trim().toLowerCase() === 'featured')).slice(0, ROW_MAX);
+      fillRow('featured', featured);
+      // pieces already showing in Featured are skipped, so the two rows never repeat each other
+      fillRow('new-arrivals', forSale.filter(p => !featured.includes(p)).slice(0, ROW_MAX));
     }
 
     function markInCart(variantId){
