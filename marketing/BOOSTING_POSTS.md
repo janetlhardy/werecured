@@ -116,6 +116,57 @@ work are the best ones. You can invite them all at once. People who aren't inter
 
 ---
 
+## Boost 2: earrings carousel (planned 2026-11-28)
+
+**Why earrings:** the first boost got lots of cheap clicks (190 for $34.88) but no sale. It sent
+everyone to a $195 bowl, which is a big decision to make from a phone. Earrings are $25–40, make an
+easy gift, and there are 40-odd pairs to browse. This time the only real change is the price point,
+so you'll see whether that was what held people back.
+
+**The photos:** eight close-ups (not the bust shots, where the earrings look tiny) in
+`werecured-product-photos/boost-2026-11-earrings/`, already numbered in posting order. Hot pink
+teardrops lead because they're the boldest colour to stop someone scrolling.
+
+1. Hot Pink Bubble Teardrops ($35)
+2. Turquoise Starfish Square Earrings ($40)
+3. Pink Blossom Bottle Earrings ($40)
+4. Mermaid Glass Bar Earrings ($35)
+5. Blue Galaxy Teardrop Studs ($35)
+6. Seashell Bottle Earrings ($40)
+7. Mermaid Tail Heart Earrings ($40)
+8. Pink Blossom Bar Earrings ($40)
+
+**Getting them onto your phone:** on the laptop, open that folder in Finder, select all eight
+(⌘A), right-click, **Share → AirDrop**, and pick your iPhone. They land in Photos.
+
+**Step 1: post it.** In Instagram tap **+**, choose **Post**, tap the **select multiple** icon
+(two overlapping squares) and pick the eight photos in order 1 to 8. No music. Caption:
+
+> Little pieces of colour for the people on your list 🎁
+>
+> Handmade resin earrings, every pair one of a kind: hot pink bubbles, tiny starfish, real pressed
+> flowers, seashells tucked into glass bottles, and shimmering mermaid glass. From $25.
+>
+> Made here on the Island. See them all at werecured.ca 💕
+>
+> #handmadeearrings #resinearrings #resinart #handmadegifts #giftsforher #shoplocalvictoria
+> #yyj #islandmade #madeinbc #shopsmallcanada
+
+You can tag each pair with Instagram's product tags if you like, as you did for the Lapis Gold bowl.
+It's optional.
+
+**Step 2: boost it.** Same as before (steps above), with these choices:
+- **Goal:** More website visits
+- **Website:** **https://werecured.ca/#earrings** (opens straight onto all the earrings)
+- **Button:** Shop now
+- **Audience:** your saved **Victoria makers** audience again, so the only change is the earrings
+- **Budget:** $5 a day for 7 days ($35). Started on the 28th or 29th, it ends around December 5,
+  which leaves time for one last short boost before December 10
+
+**Step 3: afterwards,** send Claude the Ads summary screenshot again and say whether anything sold.
+
+---
+
 ## Spending so far
 
 Keep a note here so you can see what each boost did.
@@ -123,3 +174,4 @@ Keep a note here so you can see what each boost did.
 | Dates | Post | Area | Spent | Clicks | Sales |
 |---|---|---|---|---|---|
 | Nov 20–27, 2026 | Sapphire Cascade photo | Victoria | $34.88 | 190 (18¢ each); 4,220 reached | 0 |
+| Nov 28–Dec 5, 2026 | Earrings carousel (8 pairs) | Victoria | $35 | | |
