@@ -33,6 +33,26 @@ number and a conversation with no record, no spam filter and nobody to report to
 - **Don't share** phone number, home address, or banking details.
 - **Ship only after payment has genuinely cleared**, not on a payment confirmation email.
 
+## Fake "Meta" warnings (first seen 2026-11-30, right after the first paid ads)
+
+A message says your Facebook Page "may have violated Community Standards", is "flagged as
+non-compliant", could be "permanently deactivated", and you must appeal in time by tapping
+**Start the verification** (or similar). It's a scam to steal the Facebook login, and with it the
+Page and the ad account with money in it.
+
+How to tell:
+- **The address bar said `cdn.fbsbx.com`.** That's where Facebook stores files people *upload*,
+  like Messenger attachments. Anyone can put a page there, so a Facebook-looking address proves
+  nothing. Real warnings live inside the app, not on a web page.
+- It names nothing specific: no post, no date, no rule. Real notices say which post.
+- Scare words, a deadline, and one big button.
+
+What to do: don't tap the button, don't sign in, delete the message, and block the sender. To check
+for real, open the Facebook app yourself and go to **Menu → Professional dashboard → Page status**
+(or **Account status**), or **Meta Business Suite → Notifications**. If there's no problem there,
+there's no problem. If the button was already tapped and a password typed: change the Facebook
+password straight away (new one into Dashlane) and turn on two-factor authentication.
+
 ## If in doubt
 
 Ask one question: *"What's your store's name and website?"* Genuine people answer instantly.
