@@ -46,6 +46,10 @@ How to tell:
   nothing. Real warnings live inside the app, not on a web page.
 - It names nothing specific: no post, no date, no rule. Real notices say which post.
 - Scare words, a deadline, and one big button.
+- **It can arrive inside Meta Business Suite**, in the inbox or notifications, which makes it look
+  official. It isn't: scammers send it as a message to the Page, or tag the Page in a post or
+  comment, and Business Suite shows those like anything else. Meta's own warnings never send you
+  to a web page to "verify".
 
 What to do: don't tap the button, don't sign in, delete the message, and block the sender. To check
 for real, open the Facebook app yourself and go to **Menu → Professional dashboard → Page status**
