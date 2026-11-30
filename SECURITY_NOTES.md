@@ -53,7 +53,8 @@ How to tell:
 
 What to do: don't tap the button, don't sign in, delete the message, and block the sender. To check
 for real, open the Facebook app yourself and go to **Menu → Professional dashboard → Page status**
-(or **Account status**), or **Meta Business Suite → Notifications**. If there's no problem there,
+(or **Account status**). Don't use a notification or message as proof, since the scam arrives that
+way too. If there's no problem on that status screen,
 there's no problem. If the button was already tapped and a password typed: change the Facebook
 password straight away (new one into Dashlane) and turn on two-factor authentication.
 
