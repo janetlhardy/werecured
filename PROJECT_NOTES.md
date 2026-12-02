@@ -549,6 +549,12 @@ Kept here so the idea doesn't get proposed again from scratch.
 - [x] Write a return/shipping policy ✅ (all-sales-final + damaged-refund; flat-rate shipping) — `shopify/STORE_POLICIES.md`
 - [x] Turn OFF tax collection in Shopify ✅ (2026-07-15) — "Charge tax" unticked on all products (small seller — see Sales Tax section). Confirm via a test checkout showing $0 tax.
 - [ ] Keep an eye on gross sales vs the **$10k BC PST** threshold (then $30k GST) — register when approaching
+      - **2026-12-01:** a genuine Shopify email (no-reply@shopify.com) said the store "has exceeded the sales
+        tax threshold in British Columbia". Checked Analytics: gross sales Jan 1–Dec 1 2026 were **$1,205**
+        (15 orders). Nowhere near $10k, so the alert was ignored and tax stays off. Shopify's alert
+        likely doesn't allow for BC's small-seller exemption
+      - The Shivering Sheep's bag sales count toward the same $10k (same person), and they now run through
+        this POS as Custom sales. Add both businesses together when checking
 
 ---
 
