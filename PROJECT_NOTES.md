@@ -153,13 +153,13 @@ Janet sent 226 photos on 2026-11-17. Named sheets showing which name goes with w
       pearls and moss. About 27 cm long. **$145**, name and price approved by Janet (between the agate trays at $130–135 and
       Golden Bough Platter at $150). 925 g. LIVE 2026-11-26 (checked: available, $145, 9 photos)
 
-- [ ] **Cresting Wave + Sunset Geode Bowl** (2026-12-04): `shopify/new-products-2026-12a.csv`, photos in
+- [x] **Cresting Wave + Sunset Geode Bowl** (2026-12-04): `shopify/new-products-2026-12a.csv`, photos in
       `batch-2026-12a/<handle>/` (ruler shot last in each). **Cresting Wave** (WC-4630, Home Decor):
       freehand teal wave sculpture with a hand-built white foam crest and rhinestones, about 19 cm across,
       507 g, **$150** (matches the freeform drip bowls). **Sunset Geode Bowl** (WC-4635, Bowls and Platters):
       shallow oval bowl, red to copper to gold cells with a crystal seam, about 26 cm long, 370 g, **$110**
       (matches Moonlit Tide Bowl, 367 g). Names and prices approved by Janet. Weights are in the CSV.
-      Waiting for Janet to import, add photos and set live
+      LIVE 2026-12-04 (checked: both available, right prices and weights, main photo first, ruler last)
 
 Next SKU: **WC-4640**.
 
