@@ -822,7 +822,10 @@ still prints at 38 dpi, so going bigger later is possible without a reshoot.
       `werecured-product-photos/boost-2026-11-earrings/`, caption and steps in `marketing/BOOSTING_POSTS.md`
       ("Boost 2"). Link werecured.ca/#earrings, Victoria makers audience, $35 over 7 days. Tests whether a
       $25–40 price point turns cheap clicks into sales
-- [ ] Check the earrings boost results around 2026-12-05 (clicks, cost per click, any sales), then plan one last short boost to end by Dec 10
+- [ ] Check the earrings boost results around 2026-12-05 (clicks, cost per click, any sales). No earrings sold as of 2026-12-04;
+      log the final numbers in `marketing/BOOSTING_POSTS.md`
+- [ ] Boost 3: Cresting Wave video (Janet filming weekend of 2026-12-05). Victoria only, so it can run to about
+      Dec 14–15 (local parcels arrive in a day or two). Plan in `marketing/BOOSTING_POSTS.md`
 - [x] **Done 2026-11-28 (Janet chose it):** gave New Arrivals its own always-on row under Featured
       (8 newest, automatic) instead of only appearing when nothing is tagged Featured. Featured would keep
       showing whatever's tagged, up to 8. Small change to `renderFeatured()` in index.html

@@ -167,6 +167,23 @@ It's optional.
 
 ---
 
+## Boost 3: Cresting Wave video (planned 2026-12-04)
+
+**Why:** two photo boosts brought cheap clicks but no sales, at $195 and then at $25–40. If price
+isn't what's holding people back, the next thing to test is something more eye-catching. Video is the
+biggest lever left, and the wave glows when light comes through it.
+
+**Filming:** 10–15 seconds, wave turning slowly with light behind it (windowsill or light box).
+**No music**, or royalty-free music only, so it can be boosted.
+
+**Boost:** More website visits → **https://werecured.ca/#product/cresting-wave**, Shop now, Victoria
+makers, $5 a day for 7 days, starting about December 7–8.
+
+**Christmas timing:** the Dec 10 cut-off is for parcels going further afield. A Victoria-only boost
+can run until about December 14–15, since local parcels arrive in a day or two.
+
+---
+
 ## Spending so far
 
 Keep a note here so you can see what each boost did.
@@ -174,4 +191,4 @@ Keep a note here so you can see what each boost did.
 | Dates | Post | Area | Spent | Clicks | Sales |
 |---|---|---|---|---|---|
 | Nov 20–27, 2026 | Sapphire Cascade photo | Victoria | $34.88 | 190 (18¢ each); 4,220 reached | 0 |
-| Nov 28–Dec 5, 2026 | Earrings carousel (8 pairs) | Victoria | $35 | | |
+| Nov 28–Dec 5, 2026 | Earrings carousel (8 pairs) | Victoria | $35 | | 0 so far (Dec 4) |
