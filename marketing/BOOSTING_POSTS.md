@@ -167,20 +167,53 @@ It's optional.
 
 ---
 
-## Boost 3: Cresting Wave video (planned 2026-12-04)
+## Boost 3: Aurora Bowl video (2026-12-08)
 
-**Why:** two photo boosts brought cheap clicks but no sales, at $195 and then at $25–40. If price
-isn't what's holding people back, the next thing to test is something more eye-catching. Video is the
-biggest lever left, and the wave glows when light comes through it.
+**Why a video:** two photo boosts brought cheap clicks but no sales, at $195 and then at $25–40. If
+price isn't what's holding people back, the next thing to test is something more eye-catching. The
+plan was to film the Cresting Wave, but Janet and her daughter filmed the **Aurora Bowl** ($110) on a
+turntable over a colour-changing light, with the lake behind it, and it's stunning.
 
-**Filming:** 10–15 seconds, wave turning slowly with light behind it (windowsill or light box).
-**No music**, or royalty-free music only, so it can be boosted.
+**The video:** the original (`IMG_5826.mov`, 61 seconds) has talking on it. Claude made two copies
+with **the sound removed completely**, in `werecured-product-photos/aurora-bowl-video/`:
+- `aurora-bowl-30sec-no-sound.mov` — **use this one.** Short videos get watched to the end, and
+  Instagram counts that as a good sign.
+- `aurora-bowl-full-no-sound.mov` — all 61 seconds, in case you want it later.
 
-**Boost:** More website visits → **https://werecured.ca/#product/cresting-wave**, Shop now, Victoria
-makers, $5 a day for 7 days, starting about December 7–8.
+**Getting it onto your phone:** on the laptop, open that folder, right-click the 30-second one,
+**Share → AirDrop**, and pick your iPhone. It lands in Photos.
 
-**Christmas timing:** the Dec 10 cut-off is for parcels going further afield. A Victoria-only boost
-can run until about December 14–15, since local parcels arrive in a day or two.
+**Step 1: post it as a Reel, with music.**
+1. In Instagram tap **+**, choose **Reel**, and pick the video.
+2. Tap **Next** (or the **music note** / **Audio** button) to add music.
+3. In the search box type **royalty free**, then **calm**, **ambient** or **dreamy**. Play a few, pick one
+   that feels gentle and sparkly, and tap it. Slide the bar to choose which part of the song plays.
+   - ⚠️ **Not a popular song you recognise**, even from Instagram's own list. Those are what stopped the
+     earlier reels being boosted.
+   - If you can't find anything you like, **no music is fine too.** The colours do the work.
+4. Tap **Next**, add the caption below, and **Share**.
+
+> Watch the colours change ✨
+>
+> The Aurora Bowl catches every colour of light and throws it back as rainbows. Ruffled, iridescent
+> and one of a kind: there will never be another quite like it.
+>
+> Handmade here on the Island. werecured.ca 💜
+>
+> #resinart #iridescent #handmadegifts #shoplocalvictoria #yyj #islandmade #madeinbc #shopsmallcanada
+
+**Step 2: boost it** (same as before):
+- **Goal:** More website visits
+- **Website:** **https://werecured.ca/#product/aurora-bowl** (opens straight onto the bowl)
+- **Button:** Shop now
+- **Audience:** your saved **Victoria makers**
+- **Budget:** $5 a day for 7 days ($35). It's Victoria only, so it's fine to run until about
+  December 14–15. Local parcels arrive in a day or two.
+
+**If the boost button says the audio isn't allowed:** the music isn't cleared for ads. Open the reel,
+tap **⋯ → Edit**, remove the sound, and try boosting again, or ask Claude.
+
+**The Cresting Wave video** is still a good idea for later.
 
 ---
 

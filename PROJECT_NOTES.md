@@ -824,7 +824,7 @@ still prints at 38 dpi, so going bigger later is possible without a reshoot.
       $25–40 price point turns cheap clicks into sales
 - [ ] Check the earrings boost results around 2026-12-05 (clicks, cost per click, any sales). No earrings sold as of 2026-12-04;
       log the final numbers in `marketing/BOOSTING_POSTS.md`
-- [ ] Boost 3: Cresting Wave video (Janet filming weekend of 2026-12-05). Victoria only, so it can run to about
+- [ ] Boost 3: Aurora Bowl video (filmed 2026-12-05 on a turntable with colour-changing light; silent copies made 2026-12-08). Victoria only, so it can run to about
       Dec 14–15 (local parcels arrive in a day or two). Plan in `marketing/BOOSTING_POSTS.md`
 - [x] **Done 2026-11-28 (Janet chose it):** gave New Arrivals its own always-on row under Featured
       (8 newest, automatic) instead of only appearing when nothing is tagged Featured. Featured would keep
