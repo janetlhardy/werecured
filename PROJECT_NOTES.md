@@ -115,12 +115,13 @@ Don't use the November 2026 booth photos.
       shining through the resin. Keep these pieces unsold until the application is judged
 - [ ] Check whether the jury wants photos of everything that will be sold (jewellery group shot?)
 - [ ] Find out the booth sizes offered, and the fees
-- [ ] Check whether the application needs a real booth photo or accepts a plan (email the organizers if the form doesn't say)
+- [x] Check whether the application accepts a booth plan: Janet saw that a drawing is OK (2026-12-14)
 - [ ] **January:** set up a practice booth at home (grid panels, black drape, raised table, lights, the jury pieces) and photograph it. Send that photo, with the drawn plan as backup
 - [x] Jewellery to display: 8 pendants + 8 earrings picked (2026-12-14), contact sheet
       `werecured-product-photos/vancouver-show/jewellery-picks.jpg`. Keep these unsold until November
 - [ ] Try a light under the jewellery (frosted acrylic over a white LED panel) so the resin glows
 - [ ] Jewellery display gear: 3-tier spice rack (paint it black), open black felt case, a board with black chains for dangle earrings (lit from behind), 2 gooseneck lamps (use the earring cards you already have)
+- [ ] 4 plinths (hero ~46 in tall, plus about 34, 26 and 19 in), hollow with open bottoms, matte black paint. Weight in the bottom (sandbag or bricks), a footprint at least 1/3 of the height, museum putty under each piece
 - [ ] Bed risers with deep cups for the show table, and a tablecloth long enough to reach the floor at 38 in. Check the show allows risers; ask whether a 6 ft table is possible
 - [ ] Coasters: bring 15 to 20 sets and show only 3 or 4; gift boxes with ribbon. Singles go to local markets as a "build your own set" basket
 
