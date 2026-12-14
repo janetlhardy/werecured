@@ -115,6 +115,9 @@ Don't use the November 2026 booth photos.
       shining through the resin. Keep these pieces unsold until the application is judged
 - [ ] Check whether the jury wants photos of everything that will be sold (jewellery group shot?)
 - [ ] Find out the booth sizes offered, and the fees
+- [x] Jewellery to display: 8 pendants + 8 earrings picked (2026-12-14), contact sheet
+      `werecured-product-photos/vancouver-show/jewellery-picks.jpg`. Keep these unsold until November
+- [ ] Try a light under the jewellery (frosted acrylic over a white LED panel) so the resin glows
 
 ### GitHub & Hosting
 - [x] Create GitHub account ✅
