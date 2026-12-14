@@ -102,6 +102,20 @@ white drapes behind everything. Everything learned is in `print-materials/booth-
 - [ ] Ask the questions on the checklist before booking the next show
 - [ ] Make an "All pendants $50" sign (ask Claude)
 
+### Big juried Vancouver gift show, November 2027 (added 2026-12-14)
+High-end, expensive and hard to get into, with a crowd that comes ready to spend. **Applications open
+in February 2027** and need high-quality photos of the work plus booth photos or a booth plan.
+Don't use the November 2026 booth photos.
+- [x] Pick about 8 pieces for the jury: Sapphire Cascade Drip Bowl, Lapis Gold Drip Bowl, Everlasting
+      Stone, Cresting Wave, Aurora Bowl, Wildfire Drip Bowl, Sea Glass Shallows Tray, Seafoam Agate Tray.
+      Contact sheet: `werecured-product-photos/vancouver-show/jury-picks.jpg` (outside the repo)
+- [x] Booth plan, drawn as 10 × 10 ft (front view with the real pieces, and a floor plan):
+      `werecured-product-photos/vancouver-show/booth-mockup/booth-plan.pdf`. Redraw once the booth size is known
+- [ ] **January:** reshoot all 8 the same way: one piece per photo, same background and lighting, light
+      shining through the resin. Keep these pieces unsold until the application is judged
+- [ ] Check whether the jury wants photos of everything that will be sold (jewellery group shot?)
+- [ ] Find out the booth sizes offered, and the fees
+
 ### GitHub & Hosting
 - [x] Create GitHub account ✅
 - [x] Create GitHub repository ✅
