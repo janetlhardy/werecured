@@ -115,6 +115,8 @@ Don't use the November 2026 booth photos.
       shining through the resin. Keep these pieces unsold until the application is judged
 - [ ] Check whether the jury wants photos of everything that will be sold (jewellery group shot?)
 - [ ] Find out the booth sizes offered, and the fees
+- [ ] Check whether the application needs a real booth photo or accepts a plan (email the organizers if the form doesn't say)
+- [ ] **January:** set up a practice booth at home (grid panels, black drape, raised table, lights, the jury pieces) and photograph it. Send that photo, with the drawn plan as backup
 - [x] Jewellery to display: 8 pendants + 8 earrings picked (2026-12-14), contact sheet
       `werecured-product-photos/vancouver-show/jewellery-picks.jpg`. Keep these unsold until November
 - [ ] Try a light under the jewellery (frosted acrylic over a white LED panel) so the resin glows
