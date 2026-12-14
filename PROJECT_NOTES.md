@@ -121,7 +121,7 @@ Don't use the November 2026 booth photos.
       `werecured-product-photos/vancouver-show/jewellery-picks.jpg`. Keep these unsold until November
 - [ ] Try a light under the jewellery (frosted acrylic over a white LED panel) so the resin glows
 - [ ] Jewellery display gear: 3-tier spice rack (paint it black), open black felt case, a board with black chains for dangle earrings (lit from behind), 2 gooseneck lamps (use the earring cards you already have)
-- [ ] 4 plinths (hero ~46 in tall, plus about 34, 26 and 19 in), hollow with open bottoms, matte black paint. Weight in the bottom (sandbag or bricks), a footprint at least 1/3 of the height, museum putty under each piece
+- [ ] Plinths from IKEA EKET cubes (35 cm / about 14 in each): hero = 3 stacked (about 41 in), group = 2 stacked and 1 single, so 6 cubes. Screw stacked cubes together, matte black, weight in the bottom cube, open sides facing away from the aisle for storage, museum putty under each piece
 - [ ] Bed risers with deep cups for the show table, and a tablecloth long enough to reach the floor at 38 in. Check the show allows risers; ask whether a 6 ft table is possible
 - [ ] Coasters: bring 15 to 20 sets and show only 3 or 4; gift boxes with ribbon. Singles go to local markets as a "build your own set" basket
 
