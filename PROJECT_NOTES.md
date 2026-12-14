@@ -118,7 +118,7 @@ Don't use the November 2026 booth photos.
 - [x] Jewellery to display: 8 pendants + 8 earrings picked (2026-12-14), contact sheet
       `werecured-product-photos/vancouver-show/jewellery-picks.jpg`. Keep these unsold until November
 - [ ] Try a light under the jewellery (frosted acrylic over a white LED panel) so the resin glows
-- [ ] Jewellery display gear: 3-tier spice rack (paint it black), open black felt case, a board with black chains for dangle earrings (lit from behind), 2 gooseneck lamps, white earring cards with the wordmark
+- [ ] Jewellery display gear: 3-tier spice rack (paint it black), open black felt case, a board with black chains for dangle earrings (lit from behind), 2 gooseneck lamps (use the earring cards you already have)
 - [ ] Bed risers with deep cups for the show table, and a tablecloth long enough to reach the floor at 38 in. Check the show allows risers; ask whether a 6 ft table is possible
 - [ ] Coasters: bring 15 to 20 sets and show only 3 or 4; gift boxes with ribbon. Singles go to local markets as a "build your own set" basket
 
