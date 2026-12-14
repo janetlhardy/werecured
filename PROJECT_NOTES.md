@@ -109,7 +109,7 @@ Don't use the November 2026 booth photos.
 - [x] Pick about 8 pieces for the jury: Sapphire Cascade Drip Bowl, Lapis Gold Drip Bowl, Everlasting
       Stone, Cresting Wave, Aurora Bowl, Wildfire Drip Bowl, Sea Glass Shallows Tray, Seafoam Agate Tray.
       Contact sheet: `werecured-product-photos/vancouver-show/jury-picks.jpg` (outside the repo)
-- [x] Booth plan, drawn as 10 × 10 ft (front view with the real pieces, and a floor plan):
+- [x] Booth plan, drawn as 10 × 10 ft (front view with the real pieces, jewellery table close-up, floor plan). Uses the 4 black grid panels across the back and the show's 8 ft table raised on bed risers along the left side:
       `werecured-product-photos/vancouver-show/booth-mockup/booth-plan.pdf`. Redraw once the booth size is known
 - [ ] **January:** reshoot all 8 the same way: one piece per photo, same background and lighting, light
       shining through the resin. Keep these pieces unsold until the application is judged
@@ -118,6 +118,9 @@ Don't use the November 2026 booth photos.
 - [x] Jewellery to display: 8 pendants + 8 earrings picked (2026-12-14), contact sheet
       `werecured-product-photos/vancouver-show/jewellery-picks.jpg`. Keep these unsold until November
 - [ ] Try a light under the jewellery (frosted acrylic over a white LED panel) so the resin glows
+- [ ] Jewellery display gear: 3-tier spice rack (paint it black), open black felt case, a board with black chains for dangle earrings (lit from behind), 2 gooseneck lamps, white earring cards with the wordmark
+- [ ] Bed risers with deep cups for the show table, and a tablecloth long enough to reach the floor at 38 in. Check the show allows risers; ask whether a 6 ft table is possible
+- [ ] Coasters: bring 15 to 20 sets and show only 3 or 4; gift boxes with ribbon. Singles go to local markets as a "build your own set" basket
 
 ### GitHub & Hosting
 - [x] Create GitHub account ✅
